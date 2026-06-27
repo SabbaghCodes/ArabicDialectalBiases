@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Caches / model artifacts
+.cache/
+checkpoints/
+eval_results/
+results/
+*.npz
+*.safetensors
+
+# Local data (bring your own MADAR data)
+data/
+
+# Environment / secrets
+.env
+*.env

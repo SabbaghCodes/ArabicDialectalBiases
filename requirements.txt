@@ -1,0 +1,33 @@
+# Core scientific stack
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+
+# Models / fine-tuning
+torch
+transformers
+peft
+accelerate
+huggingface_hub
+sentencepiece
+datasets
+
+# Dimensionality reduction / visualization
+umap-learn
+
+# Arabic text shaping for plots (optional but recommended)
+arabic-reshaper
+python-bidi
+
+# Optional metrics / alignment backends (used lazily; install as needed)
+# POT                 # optimal-transport token alignment (imported as `ot`)
+# dtaidistance        # DTW token alignment
+# fastdtw             # DTW fallback
+# bert-score          # downstream summarization metric
+# glotlid             # dialect identification for provenance
+# camel-tools         # alternative dialect identifier
+# mistral-common      # Ministral-3 tokenizer backend
+# PyYAML              # YAML pipeline configs for run_all.py
